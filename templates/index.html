@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiflux - Consultoría en Procesos y Automatizaciones</title>
+    <meta name="description" content="Consultoría especializada en procesos, automatizaciones y estructura empresarial para hacer crecer tu negocio de manera ordenada">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='favicon.ico') }}">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Kiflux</h1>
+                    <span>Consultoría Empresarial</span>
+                </div>
+                <nav class="nav">
+                    <a href="#servicios">Servicios</a>
+                    <a href="#contacto">Contacto</a>
+                    <a href="/agendar" class="btn-primary">Agendar Consulta</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Cuando el negocio crece, pero todo sigue dependiendo de ti
+                    </h1>
+                    <p class="hero-subtitle">
+                        Transformamos tu negocio para que funcione sin depender de ti. 
+                        Estructura, procesos y automatizaciones que liberan tu tiempo.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contacto" class="btn-primary">Contactar Ahora</a>
+                        <a href="/agendar" class="btn-secondary">Agendar Consulta Gratuita</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-visual">
+                        <div class="chart-container">
+                            <div class="chart-bar" style="height: 60%"></div>
+                            <div class="chart-bar" style="height: 80%"></div>
+                            <div class="chart-bar" style="height: 40%"></div>
+                            <div class="chart-bar" style="height: 90%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Section -->
+    <section class="main-content">
+        <div class="container">
+            <div class="content-wrapper">
+                <div class="problem-section">
+                    <div class="section-header">
+                        <h2>El problema que enfrentan muchos emprendedores</h2>
+                        <p class="section-subtitle">Cuando el negocio crece, pero todo sigue dependiendo de ti</p>
+                    </div>
+                    
+                    <div class="problem-content">
+                        <div class="problem-intro">
+                            <p class="lead-text">
+                                Muchos emprendedores sacan adelante su negocio, pero con el tiempo todo termina dependiendo de ellos. 
+                                Si tú no estás, las cosas simplemente no pasan.
+                            </p>
+                            
+                            <p class="problem-explanation">
+                                El problema no siempre es cuánto trabajas, sino cómo está funcionando el negocio por dentro.
+                            </p>
+                        </div>
+                        
+                        <div class="problems-grid">
+                            <div class="problem-card">
+                                <div class="problem-icon">❌</div>
+                                <h3>No hay procesos claros</h3>
+                                <p>Todo se hace de manera improvisada, sin una estructura definida</p>
+                            </div>
+                            <div class="problem-card">
+                                <div class="problem-icon">⚡</div>
+                                <h3>Decisiones al vuelo</h3>
+                                <p>Las decisiones se toman sin análisis previo, solo por intuición</p>
+                            </div>
+                            <div class="problem-card">
+                                <div class="problem-icon">📊</div>
+                                <h3>Falta de claridad financiera</h3>
+                                <p>No se sabe realmente cuánto se está ganando o perdiendo</p>
+                            </div>
+                            <div class="problem-card">
+                                <div class="problem-icon">👤</div>
+                                <h3>Todo depende del dueño</h3>
+                                <p>El negocio no puede funcionar sin tu presencia constante</p>
+                            </div>
+                        </div>
+                        
+                        <div class="comparison-section">
+                            <div class="comparison-header">
+                                <h3>Mientras tanto, otras empresas logran avanzar con:</h3>
+                            </div>
+                            <div class="comparison-grid">
+                                <div class="comparison-item">
+                                    <div class="comparison-icon">✅</div>
+                                    <span>Más orden y estructura</span>
+                                </div>
+                                <div class="comparison-item">
+                                    <div class="comparison-icon">✅</div>
+                                    <span>Claridad financiera</span>
+                                </div>
+                                <div class="comparison-item">
+                                    <div class="comparison-icon">✅</div>
+                                    <span>Procesos digitalizados</span>
+                                </div>
+                                <div class="comparison-item">
+                                    <div class="comparison-icon">✅</div>
+                                    <span>Tareas automatizadas</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="solution-highlight">
+                            <div class="solution-content">
+                                <h3>👉 ¿Y qué es lo que realmente importa?</h3>
+                                <p>
+                                    Tener espacio para pensar con claridad, tomar decisiones sin apuro, dejar de vivir apagando incendios. 
+                                    Que el negocio no te consuma. Que puedas crecer con orden y tomar decisiones desde lo esencial, 
+                                    los datos de tu negocio.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="kiflux-intro">
+                            <div class="kiflux-content">
+                                <h3>📌 Por eso, creamos <strong>Kiflux</strong></h3>
+                                <p>
+                                    Un equipo de consultoría con la misión de ayudarte de manera personalizada, 
+                                    trabajando codo a codo para acompañarte a estructurar tu negocio y hacerlo crecer desde los datos.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="cta-section-main">
+                            <div class="cta-content-main">
+                                <h3>¿Listo para transformar tu negocio?</h3>
+                                <p>
+                                    Coordinamos contigo una reunión de diagnóstico gratuita. 
+                                    Será una conversación directa, concreta y útil para tomar claridad sobre tus próximos pasos.
+                                </p>
+                                <div class="cta-buttons">
+                                    <a href="#contacto" class="btn-primary">Contactar Ahora</a>
+                                    <a href="/agendar" class="btn-secondary">Agendar Consulta Gratuita</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="team-signature">
+                            <div class="team-info">
+                                <div class="team-names">
+                                    <strong>Giovanni Lorenzoni | Maximiliano Guerrero</strong>
+                                </div>
+                                <p class="team-title">Consultores en gestión, estructura y control para negocios</p>
+                                                        <div class="team-contact">
+                            <span>📞 +56 9 8565 0475</span>
+                            <span>✉️ <a href="mailto:holakiflux@gmail.com">holakiflux@gmail.com</a></span>
+                        </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicios" class="services">
+        <div class="container">
+            <h2 class="section-title">Nuestros Servicios</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3>Análisis de Procesos</h3>
+                    <p>Identificamos oportunidades de mejora en tus procesos actuales y diseñamos flujos optimizados.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🤖</div>
+                    <h3>Automatizaciones</h3>
+                    <p>Implementamos soluciones tecnológicas que eliminan tareas repetitivas y aumentan la eficiencia.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📈</div>
+                    <h3>Control Financiero</h3>
+                    <p>Establecemos sistemas de control y reportes que te permiten tomar decisiones basadas en datos.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏗️</div>
+                    <h3>Estructura Empresarial</h3>
+                    <p>Diseñamos la organización interna que necesita tu negocio para crecer de manera sostenible.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>¿Listo para transformar tu negocio?</h2>
+                    <p>
+                        Agenda una consulta gratuita de 30 minutos donde analizaremos tu situación actual 
+                        y te mostraremos cómo podemos ayudarte a estructurar tu negocio.
+                    </p>
+                                            <div class="contact-details">
+                            <div class="contact-item">
+                                <span class="contact-icon">📞</span>
+                                <span>+56 9 8565 0475</span>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">✉️</span>
+                                <span>holakiflux@gmail.com</span>
+                            </div>
+                        </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Enviar Mensaje</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="nombre">Nombre *</label>
+                            <input type="text" id="nombre" name="nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje (opcional)</label>
+                            <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Enviar Mensaje</button>
+                    </form>
+                    <div id="formMessage" class="form-message"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>¿Quieres que tu negocio funcione sin depender de ti?</h2>
+                <p>Agenda tu consulta gratuita y descubre cómo estructurar tu empresa para el crecimiento</p>
+                <a href="/agendar" class="btn-primary btn-large">Agendar Consulta Gratuita</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Kiflux</h3>
+                    <p>Consultoría en gestión, estructura y control para negocios</p>
+                </div>
+                <div class="footer-contact">
+                    <p>📞 +56 9 8565 0475</p>
+                    <p>✉️ holakiflux@gmail.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Kiflux. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html> 

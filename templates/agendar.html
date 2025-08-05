@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendar Consulta - Kiflux</title>
+    <meta name="description" content="Agenda tu consulta gratuita con Kiflux para transformar tu negocio">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='favicon.ico') }}">
+</head>
+<body>
+    <div class="agendar-page">
+        <div class="agendar-content">
+            <h1>📅 Agenda tu Consulta Gratuita</h1>
+            <p>
+                Estás a un paso de transformar tu negocio. En esta consulta gratuita de 30 minutos:
+            </p>
+            
+            <ul style="text-align: left; margin: 2rem 0; line-height: 1.8;">
+                <li>Analizaremos tu situación actual</li>
+                <li>Identificaremos oportunidades de mejora</li>
+                <li>Te mostraremos cómo podemos ayudarte</li>
+                <li>Definiremos los próximos pasos</li>
+            </ul>
+            
+            <p>
+                <strong>¿Listo para hacer que tu negocio funcione sin depender de ti?</strong>
+            </p>
+            
+            <div style="margin: 2rem 0;">
+                <a href="{{ calendly_url }}" target="_blank" class="btn-primary btn-large">
+                    📅 Agendar Ahora
+                </a>
+            </div>
+            
+            <p style="font-size: 0.875rem; color: var(--text-secondary);">
+                Al hacer clic serás redirigido a Calendly para seleccionar el horario que mejor te convenga.
+            </p>
+            
+            <div style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--border-color);">
+                <p style="font-size: 0.875rem; color: var(--text-secondary);">
+                    <strong>Giovanni Lorenzoni | Maximiliano Guerrero</strong><br>
+                    Consultores en gestión, estructura y control para negocios<br>
+                    📞 +56 9 8565 0475 | ✉️ <a href="mailto:holakiflux@gmail.com">holakiflux@gmail.com</a>
+                </p>
+            </div>
+            
+            <div style="margin-top: 2rem;">
+                <a href="/" class="btn-secondary">
+                    ← Volver al Inicio
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html> 
