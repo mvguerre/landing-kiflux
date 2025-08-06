@@ -1,11 +1,15 @@
 from flask import Flask, render_template, request, jsonify
 import os
+from dotenv import load_dotenv
+
+# Cargar variables de entorno
+load_dotenv()
 
 # Inicializar la aplicación Flask
 app = Flask(__name__)
 
 # Configuración de la aplicación
-app.config['SECRET_KEY'] = 'tu_clave_secreta_aqui'
+app.config['SECRET_KEY'] = os.getenv('SECRET_KEY', 'tu_clave_secreta_aqui')
 
 @app.route('/')
 def index():
@@ -45,7 +49,7 @@ def contacto():
 def agendar():
     """Redirige a Calendly para agendar una reunión"""
     # Link de Calendly para Kiflux
-    calendly_url = "https://calendly.com/holakiflux/30min"
+    calendly_url = os.getenv('CALENDLY_URL', "https://calendly.com/holakiflux/30min?month=2025-08")
     return render_template('agendar.html', calendly_url=calendly_url)
 
 if __name__ == '__main__':
